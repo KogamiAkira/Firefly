@@ -8,10 +8,6 @@
 
 本站用来记录日常折腾、技术笔记和一些二次元相关的内容。
 
-## 📮 联系我
-
-- GitHub：[KogamiAkira](https://github.com/KogamiAkira)
-
 ---
 
 *感谢你的来访！希望在这里能找到对你有用的内容！*
