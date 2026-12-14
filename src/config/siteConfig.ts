@@ -52,7 +52,7 @@ export const siteConfig: SiteConfig = {
 
 	// 站点描述
 	description:
-		"练习时长两年半的二次元死宅，砖业IT从业者，擅长CtrlCV,以及AICode。",
+		"",
 
 	// 站点关键词
 	keywords: [
