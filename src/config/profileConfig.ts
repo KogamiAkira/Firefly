@@ -6,10 +6,10 @@ export const profileConfig: ProfileConfig = {
 	// 1. public 目录（以 "/" 开头，不优化）："/assets/images/avatar.webp"
 	// 2. src 目录（不以 "/" 开头，自动优化但会增加构建时间，推荐）："assets/images/avatar.webp"
 	// 3. 远程 URL："https://example.com/avatar.jpg"
-	avatar: "assets/images/avatar.avif",
+	avatar: "https://yxr2.kagami.kdns.fr/y9SA89MdiboBnp7.jpg",
 
 	// 名字
-	name: "泉",
+	name: "lzumi",
 
 	// 个人签名
 	bio: "练习时长两年半的二次元死宅，砖业IT从业者，擅长CtrlCV以及AICode。",
