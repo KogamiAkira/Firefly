@@ -18,7 +18,7 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 	playMode: "list",
 
 	// 是否显启用歌词
-	showLyrics: false,
+	showLyrics: true,
 
 	// 是否启用底部悬浮歌词（桌面端为三行歌词，移动端为一行歌词，播放时显示允许手动关闭，重新播放后会再次展示）
 	showFloatingLyrics: true,
@@ -51,11 +51,11 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 	local: {
 		playlist: [
 			{
-				name: "使一颗心免于哀伤",
-				artist: "知更鸟 / HOYO-MiX / Chevy",
-				url: "/assets/music/使一颗心免于哀伤-哼唱.mp3",
-				cover: "/assets/music/cover/109951169585655912.webp",
-				lrc: "",
+				name: "LOVE2000",
+				artist: "八奈見杏菜 (CV.遠野ひかる)",
+				url: "/assets/music/love2000.mp3",
+				cover: "/assets/music/cover/love2000.webp",
+				lrc: "/assets/music/lrc/love2000.lrc",
 			},
 		],
 	},
