@@ -64,7 +64,7 @@ draft: false
 ### 需要的隧道
 ![](youxuancf/16.png)
 
-### 创建两条隧道路由 一条做优选 写一条规则
+### 创建两条隧道路由 一条做优选 一条做规则
 ![](youxuancf/18.png)
 ![](youxuancf/19.png)
 ![](youxuancf/17.png)
